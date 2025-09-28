@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level-3t</title>
+</head>
+<body>
+    <form>
+        <div>
+            <!--Checkbox input element-->
+            <input type="checkbox" id="Horn" name="Horn"  checked/>
+            <label for="Horn">Horn</label>
+            <button>search</button>
+
+            <br>
+            <hr/>
+
+            <!--Radio input element-->
+            <div>
+                <form action="/server">
+
+                    <input type="Radio" name="fruit" id="apple"  value="apple"/>
+                    <label for="apple">apple</label>
+
+                    <input type="Radio" name="fruit" id="mango" value="mango" />
+                    <label for="mango">mango</label>
+
+                    <input type="Radio" name="fruit" id="banana" value="banana" />
+                    <label for="banana">banana</label>
+                    <button>search</button>
+                </form>
+            </div>
+
+            <hr>
+            <div>
+                <form action="/server">
+                    Choose your profession
+                    <Select name="profession" id="profession">
+                        <option>Select your option</option>
+                        <option value="stu">Student</option>
+                        <option value="dev">Developer</option>
+                        <option value="code">Coder</option>
+
+                    </Select>
+
+                </form>
+            </div>
+
+            <button>search</button>
+        </div>
+
+
+        <!--Range input element-->
+
+        <div>
+
+            <label for="vol">select for Your Vol</label>
+            <input type="range" min="0" max="100" id="vol" name="vol" />
+
+        </div>
+
+        <br>
+
+        <!--Text Area-->
+        <label for="feedback">please give your valuable feedback</label>
+        <textarea id="feedback" placeholder="write your feedback" name="feedback"></textarea>
+
+
+    </form>
+    
+</body>
+</html>

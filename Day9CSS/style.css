@@ -1,0 +1,40 @@
+/* #container{
+    height: 300px;
+    width: 80%;
+    background-color: azure;
+    margin:10px auto;
+    border: 2px solid black;
+}
+
+h1{
+    text-align: center;
+}
+
+#container div{
+    height: 100px;
+    width: 300px;
+    color: white;
+    text-align: center;
+
+} */
+.container{
+    height:40px;
+    border:2px solid red;
+    display: flex;
+    /* flex-direction:column; */
+    flex-wrap:wrap;
+    gap:10px;
+    row-gap: 20px;
+    column-gap: 20px;
+    flex-flow:wrp row ;
+    /* justify-content: center;  main Axis mai use karte hai */
+    justify-content: space-around;
+    justify-content: flex-end;
+    align-items:center;
+}
+.box{
+    border: 2px solid green;
+    margin: 10px 0;
+    width:80px;
+
+}

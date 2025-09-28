@@ -1,0 +1,35 @@
+h1{
+    text-align:center;
+    width:50;
+    color:black;
+    font-weight: 800;
+
+    text-decoration: underline;
+
+    /*letter spacing */
+
+    letter-spacing:10px;
+
+    /*Font-Family, it means that you can change your stylish words in different way. OR YOU can search in google cssfontstack.com */
+
+    font-family:arial;
+}
+
+h2{
+    text-align:left;
+    width:30;
+    font-weight: bolder;
+    text-decoration: overline;
+
+    /*Line height (it means that how much gap you want in paragraph) */
+    line-height:normal;
+}
+
+h3{
+    text-align:left;
+    color:red;
+    font-weight: lighter;
+
+    /*text-decoration means spelling ko kaat ker dikhayeh gaa */
+    text-decoration: line-through;
+}

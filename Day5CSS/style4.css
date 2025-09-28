@@ -1,0 +1,45 @@
+ /* Qs2 & Qs4: Change poem color to red */
+ p {
+    color: #FF0000; /* Red */
+    text-align: center; /* Qs3: Center align the poem */
+    font-family: Georgia, serif; /* Qs5: Change font to Georgia */
+    line-height: 30px; /* Qs9: Set line-height */
+}
+
+/* Qs4: Change poet's name to black */
+h3 {
+    color: black;
+    text-align: center; /* Qs3: Center align */
+}
+
+/* Qs3: Align all headings to center */
+h1 {
+    text-align: center;
+}
+
+/* Qs6: Change Wikipedia link color to green & remove underline */
+a {
+    color: rgb(0, 128, 0); /* Green */
+    text-decoration: none;
+}
+
+/* Qs7: Change button styles */
+button {
+    background-color: white;
+    color: blueviolet;
+    border: 1px solid blueviolet;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+/* Qs8: Change textarea text color to black */
+textarea {
+    color: #000000; /* Black */
+    width: 100%;
+    height: 100px;
+    font-family: Georgia, serif; /* Qs5: Font change */
+}
+
+/* Qs10: Underline only the word 'Ozymandias' in the poem */
+span.underline {
+    text-decoration: underline;

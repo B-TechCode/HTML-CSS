@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level-3</title>
+</head>
+<body>
+    <form action="/action">
+        <!--by usin (for tag) we can connect the data-->
+        <div>
+        <label for="username">username : </label>
+
+
+        <!--Here i am using name Attribute-->
+
+        <input type="username" placeholder="enter username" id="username"  name="user"/>
+
+        </div>
+
+        <div>
+            <label for="password">password : </label>
+            <input type="password" placeholder="enter password" id="password" name="pass" />
+
+            
+        </div>
+
+        <button>search</button>
+
+    </form>
+
+
+    <hr/>
+
+   <!--Here name is directly access the given url (like name= search_queary)-->
+    <form action="https://www.youtube.com/results?search_query=apple">
+        <input type="text" placeholder="enter name" id="username" name="search_query"/>
+
+        <button>search</button>
+
+    </form>
+
+    <hr/>
+
+    <!--practice question-->
+
+    <form action="https://www.google.com/search">
+        <input type="text" placeholder="search_in_google" id="username" name="q" />
+        <button>search</button>
+
+    </form>
+    
+
+</body>
+</html>

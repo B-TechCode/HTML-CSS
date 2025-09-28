@@ -1,0 +1,93 @@
+/*Universal selector */
+*{
+    font-family: 'Courier New';
+    
+}
+
+/*Element selector */
+h1,h3{
+    color:#b92b27;
+}
+
+  /*ID selector */
+#login{
+    background-color: white;
+}    
+
+#signup{
+    background-color: #b92b27;
+    color:white;
+}
+
+/*Class Selector: it is used in group , like .myclass */
+
+/*Here .upvote is class name */
+.upvote{
+    background-color: green;
+}
+
+/*Qun: Set the color paragraph inside divs with the id "myid" to green */
+
+#myId p{
+    color:green;
+}
+
+/*Descendant selector */
+
+p a{
+    color: purple;
+    background-color: yelloew;
+}
+
+/*Sibling combinator */
+
+p + h3{
+    text-decoration: underline;
+}
+
+/*Child conmbinator */
+
+div > input{
+    background-color: darksalmon;
+}
+
+/*Attribute Selector */
+
+input[type="text"]{
+    color:green;
+}
+
+input[type="password"]{
+    color:red;
+}
+
+/*Pseudo class */
+button:hover{
+    color:black;
+    background-color: white;
+}
+
+p:active{
+    font-weight: bold;
+    color:blue;
+}
+
+/* here sibling combinantor is used*/
+
+input[type="radio"]:checked + label{
+    color:red;
+    font-weight:bold;
+}
+
+/*Pseudo Element*/
+h1::first-letter{
+    color:black;
+}
+
+p::first-line{
+    color:red;
+}
+
+p::selection{
+    background-color: yellow;
+}

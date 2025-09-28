@@ -1,0 +1,45 @@
+section {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+div {
+    width: 80px;
+    height: 80px;
+    background-color: lightblue;
+    text-align: center;
+    line-height: 80px;
+    font-size: 20px;
+    font-weight: bold;
+    border: 2px solid black;
+    transition: all 0.5s ease;
+}
+
+/* 1) Rotate */
+#one {
+    transform: rotate(45deg);
+    background-color: lightcoral;
+}
+
+/* 2) Scale */
+#two {
+    transform: scale(1.5);
+    background-color: lightgreen;
+}
+
+/* 3) Translate */
+#three {
+    transform: translate(40px, 20px);
+    background-color: lightpink;
+}
+
+/* 4) Skew */
+#four {
+    transform: skew(20deg, 10deg);
+    background-color: lightyellow;
+}
+
+

@@ -1,0 +1,10 @@
+.box {
+  width: 400px;
+  height: 200px;
+  margin: 20px auto;
+  border: 2px solid black;
+
+  /* go into images/ */
+  background: url("images/img1.jpg") no-repeat center center;
+  background-size: cover;
+}

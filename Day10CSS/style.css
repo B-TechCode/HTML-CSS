@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Background image box */
+.main_box {
+  background-image: url("images/photo.jpg"); /* check path */
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Hamburger button */
+.btn_one {
+  color: white;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 16px;
+  line-height: 60px;
+  cursor: pointer;
+}
+
+/* Sidebar */
+.sidebar_menu {
+  position: fixed;
+  top: 0;
+  left: -250px; /* hidden by default */
+  width: 250px;
+  height: 100%;
+  background: #111;
+  transition: all 0.3s ease;
+  padding-top: 60px;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.5);
+}
+
+/* When checkbox is checked, sidebar shows */
+#check:checked ~ .sidebar_menu {
+  left: 0;
+}
+
+/* Logo */
+.sidebar_menu .logo {
+  position: absolute;
+  top: 0;
+  left: 20px;
+  height: 60px;
+  line-height: 60px;
+}
+
+.sidebar_menu .logo a {
+  color: white;
+  font-size: 22px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* Close button */
+.btn_two {
+  position: absolute;
+  left: 210px;
+  top: 15px;
+  font-size: 25px;
+  color: grey;
+  cursor: pointer;
+}
+
+/* Menu list */
+.sidebar_menu .menu ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar_menu .menu ul li {
+  padding: 15px 20px;
+}
+
+.sidebar_menu .menu ul li a {
+  color: white;
+  text-decoration: none;
+  margin-left: 10px;
+}
+
+.sidebar_menu .menu ul li i {
+  color: white;
+  width: 20px;
+}
+
+/* Social media */
+.sidebar_menu .social_media {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+}
+
+.sidebar_menu .social_media ul {
+  display: flex;
+  justify-content: space-around;
+  padding: 0 20px;
+  list-style: none;
+}
+
+.sidebar_menu .social_media ul li a {
+  color: white;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.sidebar_menu .social_media ul li a:hover {
+  color: #1e90ff;
+}
+
+/* Hide default checkbox */
+#check {
+  display: none;
+}
